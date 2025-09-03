@@ -64,7 +64,7 @@ int main() {
         printf("ERRO: Falha ao escrever no arquivo.\n");
     } else {
         f_printf(&fil, "Este é um arquivo de texto gerado pelo Raspberry Pi Pico.\n");
-        f_printf(&fil, "Temperatura: 27.5 C\nteste teste fabrício\n");
+        f_printf(&fil, "Temperatura: 27.5 C\ntbeste teste farício\n");
         printf("Dados escritos no arquivo.\n");
     }
 
